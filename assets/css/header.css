@@ -1,0 +1,75 @@
+.header {
+    background: linear-gradient(135deg, #8B0000 0%, #5a0000 100%);
+    padding: 1rem 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo {
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    background: linear-gradient(45deg, #FFD700, #FFFFFF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+.nav-link.active {
+    background: #FFD700;
+    color: #8B0000;
+}
+
+.user-welcome {
+    color: #FFD700;
+    font-weight: bold;
+}
+
+.logout-link {
+    background: #333;
+}
+
+.logout-link:hover {
+    background: #555;
+}
+
+.admin-link {
+    background: #FFD700;
+    color: #8B0000;
+}
+
+.admin-link:hover {
+    background: #e6c200;
+}

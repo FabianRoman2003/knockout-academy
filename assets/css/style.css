@@ -1,0 +1,509 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1820&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(45deg, #FFD700, #FFFFFF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+    color: #cccccc;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.cta-button {
+    background: #8B0000;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background: #5a0000;
+    transform: translateY(-2px);
+}
+
+.cta-button.secondary {
+    background: transparent;
+    border: 2px solid #8B0000;
+}
+
+.cta-button.secondary:hover {
+    background: #8B0000;
+}
+
+/* Features Section */
+.features {
+    padding: 4rem 0;
+    background: #1a1a1a;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.feature-card {
+    background: #2a2a2a;
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    border-top: 4px solid #8B0000;
+}
+
+.feature-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+    color: #FFD700;
+    margin-bottom: 1rem;
+}
+
+/* Disciplinas Grid */
+.disciplinas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.disciplina-card {
+    background: #2a2a2a;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.disciplina-card:hover {
+    transform: translateY(-5px);
+}
+
+.disciplina-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.disciplina-content {
+    padding: 1.5rem;
+}
+
+.disciplina-content h3 {
+    color: #FFD700;
+    margin-bottom: 1rem;
+}
+
+/* Maestros Grid */
+.maestros-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.maestro-card {
+    background: #2a2a2a;
+    border-radius: 10px;
+    padding: 2rem;
+    text-align: center;
+    border: 1px solid #333;
+}
+
+.maestro-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 3px solid #8B0000;
+}
+
+.maestro-card h3 {
+    color: #FFD700;
+    margin-bottom: 1rem;
+}
+
+/* Mission Cards */
+.mission-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+}
+
+.mission-card {
+    background: linear-gradient(145deg, #1e1e1e, #2a2a2a);
+    padding: 2.5rem;
+    border-radius: 15px;
+    border-left: 5px solid #8B0000;
+}
+
+.mission-card h2 {
+    color: #FFD700;
+    margin-bottom: 1rem;
+}
+
+/* Forms */
+.form-container {
+    max-width: 600px;
+    margin: 2rem auto;
+    background: #2a2a2a;
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #FFD700;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #444;
+    border-radius: 5px;
+    background: #1a1a1a;
+    color: white;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #8B0000;
+}
+
+.checkbox-group {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btn {
+    background: #8B0000;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background: #5a0000;
+}
+
+.btn-block {
+    width: 100%;
+}
+
+/* Tables */
+.table-container {
+    background: #2a2a2a;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 2rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #444;
+}
+
+th {
+    background: #8B0000;
+    color: white;
+    font-weight: bold;
+}
+
+tr:hover {
+    background: #333;
+}
+
+/* Messages */
+.alert {
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+.alert-success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.alert-error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+/* Estilos adicionales para index.html */
+.disciplinas-destacadas {
+    padding: 4rem 0;
+    background: #1a1a1a;
+}
+
+.disciplinas-destacadas h2 {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #FFD700;
+    font-size: 2.5rem;
+}
+
+.cta-section {
+    background: linear-gradient(135deg, #8B0000 0%, #5a0000 100%);
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.cta-content h2 {
+    color: #FFD700;
+    margin-bottom: 1rem;
+    font-size: 2.5rem;
+}
+
+.cta-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #ffffff;
+}
+
+/* Mejoras para las cards de disciplinas */
+.disciplina-card {
+    background: #2a2a2a;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: 1px solid #333;
+}
+
+.disciplina-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(139, 0, 0, 0.3);
+    border-color: #8B0000;
+}
+
+.disciplina-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.disciplina-card:hover img {
+    transform: scale(1.05);
+}
+
+.disciplina-content {
+    padding: 1.5rem;
+}
+
+.disciplina-content h3 {
+    color: #FFD700;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.disciplina-content p {
+    color: #cccccc;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .cta-content h2 {
+        font-size: 2rem;
+    }
+    
+    .disciplinas-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Estilos específicos para disciplinas.html */
+.disciplina-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin: 1rem 0;
+    padding: 1rem;
+    background: rgba(139, 0, 0, 0.1);
+    border-radius: 5px;
+    border-left: 3px solid #8B0000;
+}
+
+.nivel, .edad {
+    font-size: 0.9rem;
+    color: #FFD700;
+    font-weight: bold;
+}
+
+/* Estilos específicos para maestros.html */
+.maestro-title {
+    color: #8B0000;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.maestro-experiencia {
+    color: #FFD700;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.maestro-disciplinas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.disciplina-tag {
+    background: #8B0000;
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.maestro-bio {
+    color: #cccccc;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+.maestro-logros {
+    background: rgba(255, 215, 0, 0.1);
+    padding: 1rem;
+    border-radius: 5px;
+    border-left: 3px solid #FFD700;
+    font-size: 0.9rem;
+    color: #ffffff;
+}
+
+/* Mejoras generales */
+.subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #cccccc;
+    margin-bottom: 3rem;
+}
+
+.mission-hero {
+    text-align: center;
+    padding: 3rem 0;
+    background: linear-gradient(rgba(139, 0, 0, 0.1), rgba(139, 0, 0, 0.1));
+    border-radius: 10px;
+    margin-bottom: 3rem;
+}
+
+.mission-hero h1 {
+    color: #FFD700;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.mission-hero p {
+    font-size: 1.3rem;
+    color: #cccccc;
+}
+
+.values-section {
+    background: linear-gradient(135deg, #8B0000 0%, #5a0000 100%);
+    padding: 3rem 2rem;
+    border-radius: 15px;
+    margin: 3rem 0;
+    text-align: center;
+}
+
+.values-section h2 {
+    color: #FFD700;
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+}
